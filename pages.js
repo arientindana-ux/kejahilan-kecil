@@ -176,7 +176,7 @@ function tilt(stage) {
     <article class="like paper lk-infp"><button class="infp" id="infp" aria-label="Lepaskan kupu-kupu">${img("assets/decorations/INFP.jpg", "INFP", "INFP")}</button>
       <div class="tx"><h3>${L.personality.title}</h3><p>${L.personality.text}</p><p class="kind" id="kind" aria-live="polite">${L.personality.line}</p></div></article>
     <article class="like lk-game"><div class="tx"><h3>${L.gaming.title}</h3><p>${L.gaming.text}</p></div>
-      <div class="games">${L.gaming.games.map((g, i) => `<button class="game" style="--i:${i}" aria-label="${g.msg}"><span class="gc"><span class="gf">${ic("gamepad-2")}<b>${g.name}</b></span><span class="gb">${g.msg.replace(g.name + ": ", "")}</span></span></button>`).join("")}</div></article>`;
+      <div class="games">${L.gaming.games.map((g, i) => `<button class="game" style="--i:${i}" aria-label="${g.msg}"><span class="gc"><span class="gf">${g.logo ? `<img class="gl" src="${g.logo}" alt="" draggable="false">` : ic("gamepad-2")}<b>${g.name}</b></span><span class="gb">${g.msg.replace(g.name + ": ", "")}</span></span></button>`).join("")}</div></article>`;
 
   const peek = $(".peek"), cin = $("#cinPull"); let up = 0;
   const setPeek = v => { up = v; peek.style.transform = `translateY(${(1 - v) * 78}%)`; cin.style.transform = `translateY(${v * 34}px)`; };
