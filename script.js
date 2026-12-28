@@ -67,13 +67,14 @@ const CONFIG = {
     gaming: {
       title: "Gaming",
       text: "Dia suka coba berbagai game, dan mau ikut main kalau diajak.",
+      // logo: taruh file SVG/PNG di assets/games/ lalu isi jalurnya. Kosong = ikon gamepad
       games: [
-        { name: "Valorant", msg: "Valorant: aim check, ready?" },
-        { name: "PUBG Mobile", msg: "PUBG Mobile: let's drop together." },
-        { name: "Mobile Legends", msg: "Mobile Legends: one more match?" },
-        { name: "Roblox", msg: "Roblox: so many worlds to try." },
-        { name: "Minecraft", msg: "Minecraft: build something cozy." },
-        { name: "Genshin Impact", msg: "Genshin Impact: adventure awaits." }
+        { name: "Valorant", logo: "assets/games/valorant.svg", msg: "Valorant: aim check, ready?" },
+        { name: "PUBG Mobile", logo: "assets/games/pubg.svg", msg: "PUBG Mobile: let's drop together." },
+        { name: "Mobile Legends", logo: "", msg: "Mobile Legends: one more match?" },
+        { name: "Roblox", logo: "assets/games/roblox.svg", msg: "Roblox: so many worlds to try." },
+        { name: "Minecraft", logo: "assets/games/minecraft.svg", msg: "Minecraft: build something cozy." },
+        { name: "Genshin Impact", logo: "", msg: "Genshin Impact: adventure awaits." }
       ]
     },
     personality: {
@@ -229,7 +230,7 @@ const CONFIG = {
 
   nav: [
     ["home", "Home"], ["birthday", "Message"], ["perspective", "Perspective"], ["beginning", "Our Beginning"],
-    ["likes", "Little Things"], ["character", "Character"], ["moments", "Moments"], ["videos", "Videos"], ["cute", "Cute"], ["portrait", "Portrait"], ["music", "Music"],
+    ["likes", "Little Things"], ["character", "Character"], ["moments", "Moments"], ["videos", "Videos"], ["cute", "Cute"], ["portrait", "Portrait"], ["music", "Music"], ["radio", "Little Radio"],
     ["wishes", "Wishes"], ["note", "Note"], ["messages", "Messages"], ["extra", "Surprise"], ["bunny", "Blue Bunny"], ["things", "Never Said"], ["closing", "Closing"], ["credits", "Credits"]
   ]
 };

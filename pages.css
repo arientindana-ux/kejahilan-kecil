@@ -99,6 +99,7 @@
 .gc{position:relative;display:block;height:100%;transform-style:preserve-3d}
 .gf,.gb{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;padding:16px;border-radius:10px 10px 6px 6px;box-shadow:var(--shadow-s);backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .gf{background:linear-gradient(#fff 0 0) 50% 100%/100% 56px no-repeat,var(--baby)}.game:nth-child(even) .gf{background:linear-gradient(#fff 0 0) 50% 100%/100% 56px no-repeat,var(--sky)}
+.gl,.gf>.ic{width:44px;height:44px;margin-top:8px;color:var(--deep)}.gl{width:100%;object-fit:contain;object-position:0 50%}
 .gf b{font-weight:600;font-size:15px;line-height:1.2;min-height:24px;display:flex;align-items:center}
 .gb{justify-content:center;background:var(--deep);color:#fff;font-size:14px;line-height:1.45;transform:rotateY(180deg)}
 
