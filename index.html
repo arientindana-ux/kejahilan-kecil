@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little Birthday Surprise</title>
+<meta name="theme-color" content="#C6E6FA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600&family=Instrument+Serif&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="flower.css">
+<link rel="stylesheet" href="extras.css">
+<link rel="stylesheet" href="things.css">
+<link rel="stylesheet" href="bunny/bunny.css">
+</head>
+<body class="locked">
+
+<!-- Gambar bersama: karakter awan-anjing buatan sendiri (dipakai kalau cinnamoroll.png belum ada), awan, bintang, lentera, ikon (lucide, ISC) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pup" viewBox="0 0 200 170">
+    <ellipse cx="38" cy="92" rx="22" ry="48" fill="#fff" stroke="#A9D6F5" stroke-width="3" transform="rotate(14 38 92)"/>
+    <ellipse cx="162" cy="92" rx="22" ry="48" fill="#fff" stroke="#A9D6F5" stroke-width="3" transform="rotate(-14 162 92)"/>
+    <circle cx="100" cy="82" r="58" fill="#fff" stroke="#A9D6F5" stroke-width="3"/>
+    <circle cx="78" cy="82" r="5" fill="#4a7fb0"/><circle cx="122" cy="82" r="5" fill="#4a7fb0"/>
+    <ellipse cx="66" cy="98" rx="9" ry="5.5" fill="#BFE0F7"/><ellipse cx="134" cy="98" rx="9" ry="5.5" fill="#BFE0F7"/>
+    <path d="M92 96 q8 8 16 0" fill="none" stroke="#4a7fb0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M70 142 q30 22 60 0" fill="#fff" stroke="#A9D6F5" stroke-width="3"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 200 100">
+    <path d="M45 90a30 30 0 0 1-2-60 40 40 0 0 1 76-8 34 34 0 0 1 40 30 30 30 0 0 1-10 38z" fill="#fff"/>
+  </symbol>
+  <symbol id="lucky" viewBox="0 0 100 96">
+    <path d="M50 4c4 0 6 3 8 8l7 16c1 3 3 4 6 4l17 2c8 1 10 7 4 12L79 58c-2 2-3 4-2 7l4 17c2 7-4 11-10 7L55 80c-3-2-7-2-10 0l-16 9c-6 4-12 0-10-7l4-17c1-3 0-5-2-7L8 46c-6-5-4-11 4-12l17-2c3 0 5-1 6-4l7-16c2-5 4-8 8-8z" fill="#A9D6F5"/>
+    <path d="M50 4c4 0 6 3 8 8l7 16c1 3 3 4 6 4L50 52z" fill="#C6E6FA"/><path d="M88 34c8 1 10 7 4 12L79 58c-2 2-3 4-2 7L50 52z" fill="#8CC4EC"/>
+    <path d="M81 82c2 7-4 11-10 7L55 80c-3-2-7-2-10 0l5-28z" fill="#6FAAD8"/><path d="M19 82l4-17c1-3 0-5-2-7l29-6-5 28-16 9c-6 4-12 0-10-7z" fill="#8CC4EC"/>
+    <path d="M12 34l17-2c3 0 5-1 6-4l15 24-29 6L8 46c-6-5-4-11 4-12z" fill="#DCEFFA"/>
+  </symbol>
+  <symbol id="lantern" viewBox="0 0 90 130">
+    <path d="M45 0v14" stroke="#456b8a" stroke-width="1.5"/><path d="M28 14h34l4 8H24z" fill="#2f6fa3"/>
+    <path d="M24 22h42c14 18 14 58 0 76H24C10 80 10 40 24 22z" fill="#FFF3D6"/><path d="M36 22h18c6 20 6 56 0 76H36c-6-20-6-56 0-76z" fill="#FFE3A6"/>
+    <path d="M17 42h56M14 60h62M17 78h56" stroke="#2f6fa3" stroke-opacity=".18"/><path d="M24 98h42l-4 8H28z" fill="#2f6fa3"/><path d="M38 106v18M45 106v22M52 106v18" stroke="#6FAAD8" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
+  <symbol id="i-gamepad-2" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></symbol>
+  <symbol id="i-user-plus" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></symbol>
+  <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></symbol>
+  <symbol id="i-skip-back" viewBox="0 0 24 24"><path d="M17.971 4.285A2 2 0 0 1 21 6v12a2 2 0 0 1-3.029 1.715l-9.997-5.998a2 2 0 0 1-.003-3.432z" /> <path d="M3 20V4" /></symbol>
+  <symbol id="i-skip-forward" viewBox="0 0 24 24"><path d="M21 4v16" /> <path d="M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z" /></symbol>
+  <symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol>
+  <symbol id="i-thumbs-up" viewBox="0 0 24 24"><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88" /> <path d="M7 10v12" /></symbol>
+  <symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /> <path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /> <path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol>
+  <symbol id="i-layout-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1" /> <rect width="7" height="7" x="14" y="3" rx="1" /> <rect width="7" height="7" x="14" y="14" rx="1" /> <rect width="7" height="7" x="3" y="14" rx="1" /></symbol>
+  <symbol id="i-repeat-2" viewBox="0 0 24 24"><path d="m2 9 3-3 3 3" /> <path d="M13 18H7a2 2 0 0 1-2-2V6" /> <path d="m22 15-3 3-3-3" /> <path d="M11 6h6a2 2 0 0 1 2 2v10" /></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 2v13" /> <path d="m16 6-4-4-4 4" /> <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol>
+  <symbol id="i-mail-open" viewBox="0 0 24 24"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0z" /> <path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10" /></symbol>
+</svg>
+
+<!-- Langit -->
+<div class="bg" aria-hidden="true">
+  <svg class="cloud c1" viewBox="0 0 200 100"><path class="sh" transform="translate(0 4)" d="M45 90a30 30 0 0 1-2-60 40 40 0 0 1 76-8 34 34 0 0 1 40 30 30 30 0 0 1-10 38z"/><use href="#cloud"/></svg><svg class="cloud c2" viewBox="0 0 200 100"><path class="sh" transform="translate(0 4)" d="M45 90a30 30 0 0 1-2-60 40 40 0 0 1 76-8 34 34 0 0 1 40 30 30 30 0 0 1-10 38z"/><use href="#cloud"/></svg><svg class="cloud c3" viewBox="0 0 200 100"><path class="sh" transform="translate(0 4)" d="M45 90a30 30 0 0 1-2-60 40 40 0 0 1 76-8 34 34 0 0 1 40 30 30 30 0 0 1-10 38z"/><use href="#cloud"/></svg>
+</div>
+<div id="bubbles" aria-hidden="true"></div>
+<div id="fx" aria-hidden="true"></div>
+<div id="toast" class="paper" role="status" aria-live="polite"></div>
+
+<!-- Sampul: buku 3D (book.js) -->
+<section id="intro">
+  <canvas id="bookCanvas" aria-hidden="true"></canvas>
+  <div class="intro-card">
+    <div id="introChar" class="intro-char" hidden></div>
+    <h1 id="introTitle"></h1>
+    <p id="introSub"></p>
+    <button id="openBtn" class="btn" type="button"></button>
+  </div>
+</section>
+
+<!-- Daftar isi -->
+<nav id="nav" aria-label="Daftar isi">
+  <button id="navBtn" class="nav-tab" type="button" aria-expanded="false" aria-controls="navIn"><svg class="ic"><use href="#i-menu"/></svg><span id="navNow"></span><small id="navNum"></small></button>
+  <div class="nav-in" id="navIn" hidden></div>
+</nav>
+
+<main id="site">
+  <section id="home"></section>
+  <section id="birthday"><div class="wrap narrow" id="birthdayBody"></div></section>
+  <section id="perspective"><div class="wrap ps-grid"><header class="sec-head left"><h2>From My Perspective</h2><p>Little things that make you, you</p></header><div id="perspectiveBody"></div></div></section>
+  <section id="beginning"><div class="wrap"><header class="sec-head"><h2>A Random Comment, A Sweet Beginning</h2><p id="beginSub"></p></header><div id="timeline" class="tl"></div></div></section>
+  <section id="likes"><div class="wrap"><header class="sec-head left"><h2>Little Things About You</h2><p>Tap around, there's a bit of everything here</p></header><div id="likesGrid" class="likes"></div></div></section>
+  <section id="character"><div class="wrap" id="charBody"></div></section>
+  <section id="moments"><div class="wrap"><header class="sec-head"><h2>Our Little Moments</h2><p>Screenshots, clips, and everything we laughed at</p></header><div id="gallery"></div></div></section>
+  <section id="videos"><div class="wrap narrow"><header class="sec-head"><h2>Our Collab</h2><p id="videoSub"></p></header><div id="videoGrid"></div></div></section>
+  <section id="cute"><div class="wrap"><header class="sec-head"><h2>Cute Faces Only</h2><p id="cuteSub"></p></header><div id="cuteGrid" class="cgrid"></div></div></section>
+  <section id="portrait"><div class="wrap"><header class="sec-head left"><h2>Her Little Universe</h2><p id="ptSub"></p></header><div id="ptBody"></div></div></section>
+  <section id="music"><div class="wrap"><header class="sec-head left"><h2>A Little Playlist</h2><p>Press play when you're ready</p></header><div id="playerBox"></div></div></section>
+  <section id="wishes"><div class="wrap narrow"><header class="sec-head"><h2>My Wishes for You</h2><p id="wishSub"></p></header><div id="wishGrid" class="wishes"></div></div></section>
+  <section id="note"><div class="wrap narrow"><header class="sec-head"><h2>A Little Note</h2><p id="noteSub"></p></header><div id="noteBody"></div></div></section>
+  <section id="messages"><div class="wrap"><header class="sec-head"><h2 id="msTitle"></h2><p id="msSub"></p></header><div id="msGrid"></div><div id="msExtra"></div></div></section>
+  <section id="extra"><div class="wrap"><div class="ex-grid"><header class="sec-head left"><h2 id="exTitle"></h2><p id="exSub"></p><div id="exRes"></div></header><div id="exBody"></div></div></div></section>
+  <section id="bunny"></section>
+  <section id="things"><div class="wrap"><div id="tnTeaser" class="tn-teaser"></div></div></section>
+  <section id="closing"><div class="wrap narrow"><div id="closingBody" class="closing"></div></div></section>
+  <section id="credits" class="jx-credits"></section>
+  <footer id="foot"></footer>
+</main>
+
+<button id="fab" class="fab" type="button" aria-label="Putar atau jeda musik" hidden></button>
+
+<div id="noteModal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Pesan"></div>
+<div id="cuteModal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Foto imut"></div>
+
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto">
+  <button class="lb-x" data-lb="close" aria-label="Tutup"><svg class="ic"><use href="#i-x"/></svg></button>
+  <button class="lb-nav prev" data-lb="prev" aria-label="Sebelumnya"><svg class="ic"><use href="#i-chevron-left"/></svg></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav next" data-lb="next" aria-label="Berikutnya"><svg class="ic"><use href="#i-chevron-right"/></svg></button>
+</div>
+
+<div id="cover" class="cover" hidden aria-hidden="true"><div class="cover-leaf"><svg><use href="#cloud"/></svg><p></p></div></div>
+
+<script src="vendor/anime.min.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="script.js"></script>
+<script src="content.js"></script>
+<script src="hub.js"></script>
+<script src="pages.js"></script>
+<script src="book.js"></script>
+<script src="flower.js"></script>
+<script src="mascot.js"></script>
+<script src="portrait.js"></script>
+<script src="messages.js"></script>
+<script src="credits.js"></script>
+<script src="things.js"></script>
+<script src="bunny/art.js"></script>
+<script src="bunny/motion.js"></script>
+<script src="bunny/sound.js"></script>
+<script src="bunny/world.js"></script>
+<script src="bunny/section.js"></script>
+</body>
+</html>
